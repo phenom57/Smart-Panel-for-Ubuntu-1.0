@@ -1,0 +1,9 @@
+{
+  "uuid": "smart-panel@sudhanshu.dev",
+  "name": "Smart Panel",
+  "description": "Bottom panel with a choice of launcher icons, application icons, count badges, and a Show Desktop button.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.smart-panel",
+  "url": "",
+  "version": 2
+}

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.smart-panel.position">
+    <value nick="bottom" value="0"/>
+    <value nick="top" value="1"/>
+  </enum>
+  <enum id="org.gnome.shell.extensions.smart-panel.badge-source">
+    <value nick="auto" value="0"/>
+    <value nick="notifications" value="1"/>
+    <value nick="windows" value="2"/>
+  </enum>
+  <enum id="org.gnome.shell.extensions.smart-panel.badge-color">
+    <value nick="red" value="0"/>
+    <value nick="blue" value="1"/>
+    <value nick="green" value="2"/>
+  </enum>
+  <enum id="org.gnome.shell.extensions.smart-panel.launcher-icon">
+    <value nick="skull" value="0"/>
+    <value nick="bow" value="1"/>
+    <value nick="spiderman" value="2"/>
+    <value nick="grid" value="3"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.smart-panel" path="/org/gnome/shell/extensions/smart-panel/">
+    <key name="position" enum="org.gnome.shell.extensions.smart-panel.position">
+      <default>'bottom'</default>
+      <summary>Panel position</summary>
+    </key>
+    <key name="panel-height" type="i">
+      <range min="32" max="96"/>
+      <default>48</default>
+      <summary>Panel height in pixels</summary>
+    </key>
+    <key name="icon-size" type="i">
+      <range min="16" max="72"/>
+      <default>32</default>
+      <summary>Application icon size in pixels</summary>
+    </key>
+    <key name="launcher-icon-size" type="i">
+      <range min="16" max="72"/>
+      <default>32</default>
+      <summary>Launcher icon size in pixels</summary>
+    </key>
+    <key name="launcher-icon" enum="org.gnome.shell.extensions.smart-panel.launcher-icon">
+      <default>'skull'</default>
+      <summary>Launcher icon</summary>
+      <description>Skull, bow, Spider-Man mask, or the application grid icon.</description>
+    </key>
+    <key name="use-ghost-icon" type="b">
+      <default>true</default>
+      <summary>Legacy skull switch. The launcher icon setting replaces this.</summary>
+    </key>
+    <key name="show-desktop-button" type="b">
+      <default>true</default>
+      <summary>Show the Show Desktop button</summary>
+    </key>
+    <key name="enable-hover-animations" type="b">
+      <default>true</default>
+      <summary>Animate icons on hover</summary>
+    </key>
+    <key name="badge-source" enum="org.gnome.shell.extensions.smart-panel.badge-source">
+      <default>'auto'</default>
+      <summary>Unused. Badges no longer count open windows.</summary>
+    </key>
+    <key name="badge-color" enum="org.gnome.shell.extensions.smart-panel.badge-color">
+      <default>'red'</default>
+      <summary>Badge color</summary>
+    </key>
+    <key name="show-badges" type="b">
+      <default>true</default>
+      <summary>Show count badges</summary>
+    </key>
+    <key name="enable-animations" type="b">
+      <default>true</default>
+      <summary>Enable animations</summary>
+    </key>
+    <key name="animation-speed" type="d">
+      <range min="0.25" max="3.0"/>
+      <default>1.0</default>
+      <summary>Animation speed multiplier (higher is slower)</summary>
+    </key>
+    <key name="hover-zoom" type="d">
+      <range min="1.0" max="1.6"/>
+      <default>1.25</default>
+      <summary>Icon zoom factor on hover</summary>
+    </key>
+    <key name="show-clock" type="b">
+      <default>false</default>
+      <summary>Show a clock on the right side of this panel</summary>
+    </key>
+  </schema>
+</schemalist>
